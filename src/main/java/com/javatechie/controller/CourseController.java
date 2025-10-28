@@ -68,5 +68,8 @@ public class CourseController {
         return "Hello Techie , AWS CICD Example working fine !";
     }
 
-
+    @GetMapping("/info")
+    public String serviceInfo() {
+        return "Course Service - Version 1.0.0";
+    }
 }
